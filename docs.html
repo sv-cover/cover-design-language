@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="mobileoptimized" content="0">
+    <title>Cover Boilerplate</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" type='text/css'>
+    <link rel="stylesheet" href="css/font-awesome.min.css" type='text/css'>
+    <link rel="stylesheet" href="css/cdl.css" type="text/css" media="all">
+    <link rel="stylesheet" href="css/docs.css" type="text/css" media="all">
+</head>
+<body>
+    <nav class="navbar navbar-cover">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button class="navbar-toggle collapsed navicon-button" href="#navbar-main-collapse" data-toggle="collapse" aria-expanded="false" aria-controls="navbar-main-collapse"><span class="navicon navicon-white"></span></button>
+                <a href="//www.svcover.nl/" class="navbar-logo"><img src="img/cover.png" alt="Cover"></a>
+                <a href="index.html" class="navbar-brand">Cover Design Language</a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar-main-collapse">
+                <ul class="navbar-right">
+                    <li class="active"><a href="docs.html">Docs</a></li>
+                    <li><a href="examples">Examples</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container container-narrow">
+        <section id="intro">
+            <h1>Documentation</h1>
+            <p>
+                This CSS and boilerplate will be updated and heavily modified as soon as we have a new layout for the website or the <a href="https://www.svcover.nl/workinggroups.php">working group Corporate identity</a> has produced something useful. Currently, I am thinking to replace it something heavily based on Boostrap 4. Therefore, it is advised not to use features that will be <a href="http://v4-alpha.getbootstrap.com/migration/#whats-removed">depricated</a> in Bootstrap 4.
+            </p>
+        </section>
+        <section id="navigation">
+            <h1>Navbar</h1>
+            <p>To get a responsive navbar like the one on this page, use the code below. The implementation is quite based on the <a href="http://getbootstrap.com/components/#navbar">navbar of Bootstrap</a>. Instead of <code>.navbar.navbar-default</code> or <code>.navbar.navbar-inverse</code>, use <code>.navbar.navbar-cover</code>. The following things are implemented diferrently.</p>
+            <table class="table table-bordered">
+                <tr>
+                    <th>Brand image</th>
+                    <td>
+                        Wrap the <code>img</code> with the Cover logo in a <code>.navbar-logo</code>.
+                    </td>
+                </tr>
+                <tr>
+                    <th>Responsive Navbar Toggle</th>
+                    <td>
+                        We use the <a href="#icons">navicon transformicon</a> instead of the Bootstrap navicon
+                    </td>
+                </tr>
+                <tr>
+                    <th>Navigation ul</th>
+                    <td>
+                        Because of lazyness, the ul containing the actual navigation does <em>not</em> have <code>.nav.navbar</code>. I'm sorry, just deal with it. Or make implement it in such a way that is does not break (and send me your implementation).
+                    </td>
+                </tr>
+            </table>
+            <p>
+                Only the Bootstrap features used in the navbar on this page are tested. If you want to implement another feature, please contact me, so we can discus the preferred style for it.
+            </p>
+
+<div class="example">
+    <nav class="navbar navbar-cover">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button class="navbar-toggle collapsed navicon-button" href="#navbar-demo-collapse" data-toggle="collapse" aria-expanded="false" aria-controls="navbar-demo-collapse">
+                    <span class="navicon navicon-white"></span>
+                </button>
+                <a href="//www.svcover.nl/" class="navbar-logo"><img src="img/cover.png" alt="Cover"></a>
+                <a href="#" class="navbar-brand">App Name</a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar-demo-collapse">
+                <ul class="navbar-right">
+                    <li class="active"><a href="#">Link</a></li>
+                    <li><a href="#">Link</a></li>
+                    <li class="dropdown">
+                        <a href="#"  class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                            <i class="fa fa-angle-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-header">Dropdown Links</li>
+                            <li><a href="#">Link</a></li>
+                            <li><a href="#">Link</a></li>
+                            <li role="separator" class="divider"></li>
+                            <li class="dropdown-header">Separated Links</li>
+                            <li><a href="#">Link</a></li>
+                            <li><a href="#">Link</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+<div class="highlight">
+<pre class="language-html" data-lang="html">
+&lt;nav class=&quot;navbar navbar-cover&quot;&gt;
+    &lt;div class=&quot;container-fluid&quot;&gt;
+        <span class="c">&lt;!-- Header with brand and toggle for mobile display --&gt;</span>
+        &lt;div class=&quot;navbar-header&quot;&gt;
+            &lt;button class=&quot;navbar-toggle collapsed navicon-button&quot; href=&quot;#navbar-demo-collapse&quot; data-toggle=&quot;collapse&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;navbar-demo-collapse&quot;&gt;
+                &lt;span class=&quot;navicon navicon-white&quot;&gt;&lt;/span&gt;
+            &lt;/button&gt;
+            &lt;a href=&quot;//www.svcover.nl/&quot; class=&quot;navbar-logo&quot;&gt;&lt;img src=&quot;img/cover.png&quot; alt=&quot;Cover&quot;&gt;&lt;/a&gt;
+            &lt;a href=&quot;#&quot; class=&quot;navbar-brand&quot;&gt;App Name&lt;/a&gt;
+        &lt;/div&gt;
+        <span class="c">&lt;!-- Toggleable content --&gt;</span>
+        &lt;div class=&quot;collapse navbar-collapse&quot; id=&quot;navbar-demo-collapse&quot;&gt;
+            &lt;ul class=&quot;navbar-right&quot;&gt;
+                &lt;li class=&quot;active&quot;&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                <span class="c">&lt;!-- Dropdown menu --&gt;</span>
+                &lt;li class=&quot;dropdown&quot;&gt;
+                    &lt;a href=&quot;#&quot;  class=&quot;dropdown-toggle&quot; data-toggle=&quot;dropdown&quot; role=&quot;button&quot; aria-haspopup=&quot;true&quot; aria-expanded=&quot;false&quot;&gt;
+                        &lt;i class=&quot;fa fa-angle-down&quot;&gt;&lt;/i&gt;
+                    &lt;/a&gt;
+                    &lt;ul class=&quot;dropdown-menu&quot;&gt;
+                        &lt;li class=&quot;dropdown-header&quot;&gt;Dropdown links&lt;/li&gt;
+                        &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                        &lt;li role=&quot;separator&quot; class=&quot;divider&quot;&gt;&lt;/li&gt;
+                        &lt;li class=&quot;dropdown-header&quot;&gt;Separated links&lt;/li&gt;
+                        &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                    &lt;/ul&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;
+</pre>
+</div>
+        </section>
+        <section id="pages">
+            <h1>Pages</h1>
+            <h2>Simple pages</h2>
+            <p>
+                For simple pages the default Bootstrap <code>.container</code> can be used to wrap the content. In some cases, like this page, it may however be desirable to have a narrower container. For this, a <code>.container-narrow</code> can be used, which will render a container that won't grow wider than 750px.
+            </p>
+                <div class="highlight">
+                    <pre class="language-html" data-lang="html">&lt;div class=&quot;container-narrow&quot;&gt;...&lt;/div&gt;</pre>
+                </div>
+            <p>
+                Other pages may require a full-width container, unless the screen is really large. For this, a <code>.container-wide</code> can be used, which behaves just the same as Bootstrap's <code>.container-fluid</code>, unless the screen is wider than 1170px, which is when the container will stop growing.
+            </p>
+            <h2>Complex pages</h2>
+            <p>
+                For complex pages, please refer to the <a href="http://getbootstrap.com/css/#grid">Bootstrap grid system</a>. As an alternative, the powerful <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">CSS Flexbox</a> can be used. For this, the flexbox container is added. Just add <code>.container-flex</code> to a container of any kind (<code>.container</code>, <code>.container-fluid</code>, <code>.container-narrow</code> or <code>.container-wide</code>). Please note that there is no need for using <code>.row</code>s now and you have to implement the flex properties of the columns yourself.
+            </p>
+            <div class="highlight">
+<pre class="language-html" data-lang="html">
+&lt;div class=&quot;container container-flex&quot;&gt;
+    &lt;div class=&quot;your-column&quot;&gt;...&lt;/div&gt;
+    &lt;div class=&quot;your-other-column&quot;&gt;...&lt;/div&gt;
+    ...
+&lt;/div&gt;
+</pre>
+            </div>
+            <h2>Subnavigation</h2>
+            <p>
+                In some cases, subnavigation may be desired, which can be provided by the responsible subnavigation layout, as demonstrated below. The subnavigation layout works just fine with the Bootstrap grid system, as long as you don't forget to define the column sizes with the appropriate bootstrap <code>.col-*-*</code> classes.
+            </p>
+            <div class="example">
+                <div class="container">
+                    <div class="row">
+                        <div class="side-nav col-md-2 col-xs-12">
+                            <div class="side-nav-header">
+                                <h2>Title</h2>
+                            </div>
+                            <nav>
+                                <ul>
+                                    <li class="active"><a href="#">Link</a></li>
+                                    <li class=""><a href="#">Link</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                        <div class="content col-md-10 col-xs-12">
+                            <div class="content-header">
+                                <h2>Content title</h2>
+                                <div class="content-controls">
+                                    <a href="#" class="btn btn-primary">Option</a>
+                                </div>
+                            </div>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+<div class="highlight">
+<pre class="language-html" data-lang="html">
+&lt;div class=&quot;container&quot;&gt;
+    &lt;div class=&quot;row&quot;&gt;
+        <span class="c">&lt;!-- Navigation sidebar, full width on small screens --&gt;</span>
+        &lt;div class=&quot;side-nav col-md-2 col-xs-12&quot;&gt;
+            &lt;div class=&quot;side-nav-header&quot;&gt;
+                &lt;h2&gt;Title&lt;/h2&gt;
+            &lt;/div&gt;
+            &lt;nav&gt;
+                &lt;ul&gt;
+                    &lt;li class=&quot;active&quot;&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                    &lt;li class=&quot;&quot;&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/nav&gt;
+        &lt;/div&gt;
+        <span class="c">&lt;!-- Content, full width on small screens --&gt;</span>
+        &lt;div class=&quot;content col-md-10 col-xs-12&quot;&gt;
+            &lt;div class=&quot;content-header&quot;&gt;
+                &lt;h2&gt;Content title&lt;/h2&gt;
+                &lt;div class=&quot;content-controls&quot;&gt;
+                    &lt;a href=&quot;#&quot; class=&quot;btn btn-primary&quot;&gt;Option&lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            ...
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+</div>
+            <p>
+                For the headings in both <code>.side-nav-header</code> and <code>.content-header</code>, every heading (<code>&lt;h1&gt;</code>-<code>&lt;h6&gt;</code>) can be used. But please keep accessability in mind, so that screen readers can make sense of your pages and know what is important and what not.
+            </p>
+            <p>
+                If desired, the <code>.conten-controls</code> and the <code>.side-nav-header</code> can be left out, as demonstrated below. To properly align the <code>.side-nav</code> when no <code>.side-nav-header</code> is provided, use a <code>.side-nav.no-header</code>.
+            </p>
+            <p>
+                Instead of using the Bootstrap grid system, the CSS Flexbox can also be used for the subnavigation layout. In this case, there is no need to use <code>.row</code>s or <code>.col-*-*</code>s. The width of the side-nav is set to a fixed 200px in the Flexbox layout (note: in the example, it is set to 120px, as the space here is quite narrow).
+            </p>
+            <div class="example">
+                <div class="container container-flex">
+                    <div class="side-nav no-header">
+                        <nav>
+                            <ul>
+                                <li class="active"><a href="#">Link</a></li>
+                                <li class=""><a href="#">Link</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="content">
+                        <div class="content-header">
+                            <h2>Content title</h2>
+                        </div>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                        </p>
+                    </div>
+                </div>
+            </div>
+<div class="highlight">
+<pre class="language-html" data-lang="html">
+&lt;div class=&quot;container container-flex&quot;&gt;
+    <span class="c">&lt;!-- Navigation sidebar, no header for demonstration purposes --&gt;</span>
+    &lt;div class=&quot;side-nav no-header&quot;&gt;
+        &lt;nav&gt;
+            &lt;ul&gt;
+                &lt;li class=&quot;active&quot;&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+                &lt;li class=&quot;&quot;&gt;&lt;a href=&quot;#&quot;&gt;Link&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/div&gt;
+    <span class="c">&lt;!-- Content, no controlls for demonstration purposes --&gt;</span>
+    &lt;div class=&quot;content&quot;&gt;
+        &lt;div class=&quot;content-header&quot;&gt;
+            &lt;h2&gt;Content title&lt;/h2&gt;
+        &lt;/div&gt;
+        ...
+    &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+</div> 
+        </section> 
+        <section id="icons">
+            <h1>Icons</h1>
+            <h2>Font Awesome</h2>
+            <p>For icons, preferably use <a href="http://fortawesome.github.io/Font-Awesome/">Font Awesome</a>. As for now, <a href="http://getbootstrap.com/components/#glyphicons">Glyphicons</a> are available in Bootstrap, but will be depricated in Bootstrap 4, so please consider using alternatives.</p>
+            <h2>Navicon Transformicons</h2>
+            <p>
+                The css also contains a modified version of the <a href="http://codepen.io/bennettfeely/pen/twbyA">Navicon Transformicons</a> by <a href="https://twitter.com/bennettfeely">Bennet Feely</a>. For demonstration purposes, these are added to bootstrap buttons. However, it is possible to place them inside a container of any kind.
+            </p>
+            <p>
+                Placing the navicon <code>&lt;span class=&quot;navicon&quot;&gt;&lt;/span&gt;</code> within a <code>.navicon-button</code>, will animate the icon. The navicon can be transformed into different shapes: minus (default), plus (<code>.navicon-plus</code>), times (<code>.navicon-times</code>) and arrows in 4 directions (e.g. <code>.navicon-arrow</code> (default: left) or <code>.navicon-arrow.navicon-arrow-up</code>). The transformed state of the navicon will be activated in an <code>.navicon-button[aria-expanded=true]</code> (default to Bootstrap's Collapse jQuery plugin) or <code>.navicon-button.open</code>.
+            </p>
+            <div class="example">
+                <button class="btn btn-default navicon-demo navicon-button"><span class="navicon navicon-arrow"></span></button>
+                <button class="btn btn-default navicon-demo navicon-button"><span class="navicon navicon-arrow navicon-arrow-up"></span></button>
+                <button class="btn btn-default navicon-demo navicon-button"><span class="navicon navicon-arrow navicon-arrow-right"></span></button>
+                <button class="btn btn-default navicon-demo navicon-button"><span class="navicon navicon-arrow navicon-arrow-down"></span></button>
+                <button class="btn btn-default navicon-demo navicon-button"><span class="navicon navicon-times"></span></button>
+                <button class="btn btn-default navicon-demo navicon-button"><span class="navicon navicon-plus"></span></button>
+                <button class="btn btn-default navicon-demo navicon-button"><span class="navicon"></span></button>
+                <button class="btn btn-primary navicon-demo"><span class="navicon navicon-white"></span></button>
+                <button class="btn btn-success navicon-demo navicon-button"><span class="navicon navicon-white"></span></button>
+                <button class="btn btn-link navicon-demo navicon-button"><span class="navicon navicon-red"></span></button>
+            </div>
+<div class="highlight">
+<pre class="language-html" data-lang="html">
+<span class="c">&lt;!-- Arrow left --&gt;</span>
+&lt;button class=&quot;btn btn-default navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon navicon-arrow&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Arrow up --&gt;</span>
+&lt;button class=&quot;btn btn-default navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon navicon-arrow navicon-arrow-up&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Arrow right --&gt;</span>
+&lt;button class=&quot;btn btn-default navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon navicon-arrow navicon-arrow-right&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Arrow down --&gt;</span>
+&lt;button class=&quot;btn btn-default navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon navicon-arrow navicon-arrow-down&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Times --&gt;</span>
+&lt;button class=&quot;btn btn-default navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon navicon-times&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Plus --&gt;</span>
+&lt;button class=&quot;btn btn-default navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon navicon-plus&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Minus --&gt;</span>
+&lt;button class=&quot;btn btn-default navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Unanimated white --&gt;</span>
+&lt;button class=&quot;btn btn-primary&quot;&gt;
+    &lt;span class=&quot;navicon navicon-white&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Minus white  --&gt;</span>
+&lt;button class=&quot;btn btn-success navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon navicon-white&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+<span class="c">&lt;!-- Minus red  --&gt;</span>
+&lt;button class=&quot;btn btn-link navicon-button&quot;&gt;
+    &lt;span class=&quot;navicon navicon-red&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+</pre>
+</div>
+        </section> 
+    </div>
+    <script src="js/jquery-1.11.3.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script>
+        $(".navicon-demo").click(function(){
+            $(this).toggleClass("open");
+        });
+        $(".example a").click(function(evt){
+            evt.preventDefault();
+        });
+    </script>
+</body>
+</html>
+     
