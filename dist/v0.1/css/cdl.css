@@ -1,3 +1,7 @@
+/*!
+ * Cover Design Language v0.1 (https://cdl.svcover.nl)
+ */
+
 @-ms-viewport       { width: device-width; }
 
 html, body {
@@ -527,6 +531,22 @@ nav.navbar-cover .navicon-button:visited{
          box-sizing: border-box;
 }
 
+.side-nav nav ul li.divider{
+    height: 1px;
+    margin: 9px 0;
+    overflow: hidden;
+    background-color: #e5e5e5;
+}
+
+.side-nav nav ul li.sidenav-header{
+    display: block;
+    padding: .3rem 15px;
+    /*font-size: 12px;*/
+    font-weight: bold;
+    line-height: 1.42857143;
+    color: #777;
+    white-space: nowrap;
+}
 
 .side-nav nav ul li a,
 .side-nav nav ul li a:visited{
