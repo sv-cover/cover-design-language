@@ -50,6 +50,12 @@ footer.footer-docs ul.list-inline{
 	margin-bottom: 0	;
 }
 
+@media (max-width: 500px) {
+    nav.navbar-cover a.navbar-logo{
+        display: none;
+    }
+}
+
 .example { 
 	position: relative; 
 	padding: 45px 15px 15px; 
