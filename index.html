@@ -26,15 +26,41 @@
             </div>
         </div>
     </nav>
+    <header class="header-docs text-center">
+        <h1>Cover Design Language</h1>
+        <p class="lead">
+            An extention of <a href="http://getbootstrap.com">Bootstrap</a> to easily make Cover webpages in a standardised layout, as a temporary way to make all pages recognizable while waiting for a well designed corporate identity.
+        </p>
+        <p>
+            <a href="#getting_started" class="btn btn-cover btn-lg">Get started</a>
+        </p>
+    </header>
     <div class="container container-narrow">
-        <section id="intro">
-            <h1>Cover Boilerplate</h1>
+        <section id="getting_started">
+            <h1>Getting Started</h1>
             <p>
-                A responsive boilerplate for Cover webpages, based on <a href="http://getbootstrap.com">Bootstrap</a>, made by <a href="mailto:martijnluinstra@gmail.com">Martijn Luinstra</a> as a temporary solution to stop making the same page over and over again. It is reccomended to use the default boilerplate, which uses the cdl css on the cover server,  <a href="http://www.bootstrapcdn.com/">Bootstrap CDN</a> and <a href="http://jquery.com/download/#using-jquery-with-a-cdn">jQuery CDN</a>.
+                To kickstart your project, you can use the boilerplate we provide. To improve the load times of your pages, it is reccomended to use the default boilerplate, which uses the CDL CSS files on the cover server, <a href="http://www.bootstrapcdn.com/">Bootstrap CDN</a> and <a href="http://jquery.com/download/#using-jquery-with-a-cdn">jQuery CDN</a>. For projects that need to be able to run without any dependencies, or for local testing, you can use the Local Boilerplate, which includes Bootstrap, Jquery and FontAwesome.
             </p>
             <p>
-                <a class="btn btn-primary btn-lg" href="//cdl.svcover.nl/dist/v0.1/boilerplate.zip">Download Boilerplate</a>
-                <a class="btn btn-default btn-lg" href="//cdl.svcover.nl/dist/v0.1/boilerplate_local.zip">Download Local Boilerplate</a>
+                <a class="btn btn-primary" href="//cdl.svcover.nl/dist/v0.1/boilerplate.zip">Download Boilerplate</a>
+                <a class="btn btn-default" href="//cdl.svcover.nl/dist/v0.1/boilerplate_local.zip">Download Local Boilerplate</a>
+            </p>
+            <p>
+                As an alternative to the boilerplate, you can include the files yourself. Make sure to include the right versions of the external dependencies.
+            </p>
+            <div class="highlight">
+                <pre class="language-html" data-lang="html">&lt;link rel=&quot;stylesheet&quot; href=&quot;//cdl.svcover.nl/dist/v0.1/css/cdl.css&quot; type=&quot;text/css&quot;&gt;</pre>
+            </div>
+        </section>
+        <section id="dependencies">
+            <h1>Dependencies</h1>
+            <p>
+                CDL v0.1 depends on a few external sources, conveniently listed here. Even though CDL does currently not contain custom Javascript, jQuery is listed as a dependency as it is used by Bootstrap's javascript/jQuery libraries. All versions other than the ones listed below are currently untested.
+                <ul>
+                  <li><a href="http://getbootstrap.com">Bootstrap</a> version 3.3.5</li>
+                  <li><a href="http://fortawesome.github.io/Font-Awesome/">Font Awesome</a> version 4.4.0</li>
+                  <li><a href="http://jquery.com/">jQuery</a> version 1.11.3</li>
+                </ul>
             </p>
         </section>
     </div>

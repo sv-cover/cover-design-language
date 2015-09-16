@@ -1,3 +1,44 @@
+header.header-docs{
+	position:relative;
+	padding: 2em 15px;
+	background: #eee;
+}
+
+header.header-docs > h1{
+	margin: 0;
+}
+
+header.header-docs > h1:after{
+	content: "";
+	display: block;	
+	background: #c60c30;
+	max-width: 8em;
+	width: 50%;
+	height: 1px;
+	margin: .3em auto .5em;
+}
+
+header.header-docs .btn-cover{
+	background: none;
+	color: #c60c30;
+	border: 1px solid #c60c30;
+}
+
+@media (min-width: 768px) {
+	header.header-docs{
+		padding: 5em 15px;
+	} 
+
+	header.header-docs > p.lead{
+		max-width: 600px;
+		margin: 0 auto;
+	}
+
+	header.header-docs .btn-cover{
+		margin: 1em 0 0 0;
+	}
+}
+
 .example { 
 	position: relative; 
 	padding: 45px 15px 15px; 
