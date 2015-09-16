@@ -39,6 +39,17 @@ header.header-docs .btn-cover{
 	}
 }
 
+footer.footer-docs{
+	margin-top: 30px;
+	/*background: #eee;*/
+	padding: 10px 15px;
+	border-top: 1px solid #eee;
+}
+
+footer.footer-docs ul.list-inline{
+	margin-bottom: 0	;
+}
+
 .example { 
 	position: relative; 
 	padding: 45px 15px 15px; 
